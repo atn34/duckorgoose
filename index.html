@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Duck or Goose Quiz</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Duck or Goose?</h1>
+        <div class="score">
+            Score: <span id="correct">0</span> / <span id="total">0</span>
+        </div>
+        <div class="image-container">
+            <img id="quiz-image" src="" alt="Bird to identify">
+        </div>
+        <div class="buttons">
+            <button id="duck-btn" class="answer-btn">🦆 Duck</button>
+            <button id="goose-btn" class="answer-btn">🪿 Goose</button>
+        </div>
+        <div id="feedback" class="feedback hidden"></div>
+    </div>
+    <script src="js/app.js"></script>
+</body>
+</html>
